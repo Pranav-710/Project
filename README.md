@@ -17,9 +17,9 @@ Only the targets in [CMakeLists.txt](CMakeLists.txt) are currently built and ins
 
 ## Mini-projects
 
-- [Go-to-goal controller](mini-projects/go-to-goal): pose feedback and proportional steering in turtlesim.
-- [GPS waypoint navigation and obstacle avoidance](mini-projects/waypoint-navigation): related GPS, IMU and LiDAR source examples.
-- [Motion patterns](mini-projects/motion-patterns): straight, square and spiral motion experiments.
+- [Go-to-goal controller](https://github.com/Pranav-710/ros2-go-to-goal): pose feedback and proportional steering in turtlesim.
+- [GPS waypoint navigation and obstacle avoidance](https://github.com/Pranav-710/gps-waypoint-navigation): related GPS, IMU and LiDAR source examples.
+- [Motion patterns](https://github.com/Pranav-710/ros2-motion-patterns): straight, square and spiral motion experiments.
 
 ## Build
 
