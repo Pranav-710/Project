@@ -15,6 +15,12 @@ A collection of ROS 2 learning and prototyping nodes covering publish/subscribe 
 
 Only the targets in [CMakeLists.txt](CMakeLists.txt) are currently built and installed. Some additional source files are exploratory and require target definitions and dependency review before use.
 
+## Mini-projects
+
+- [Go-to-goal controller](mini-projects/go-to-goal): pose feedback and proportional steering in turtlesim.
+- [GPS waypoint navigation and obstacle avoidance](mini-projects/waypoint-navigation): related GPS, IMU and LiDAR source examples.
+- [Motion patterns](mini-projects/motion-patterns): straight, square and spiral motion experiments.
+
 ## Build
 
 Install ROS 2, colcon, rosdep and turtlesim for your distribution. In a fresh sourced ROS 2 terminal:
